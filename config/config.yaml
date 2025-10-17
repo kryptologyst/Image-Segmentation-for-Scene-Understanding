@@ -1,0 +1,25 @@
+# Image Segmentation for Scene Understanding
+
+model:
+  device: auto  # auto, cuda, cpu
+  weights: COCO_WITH_VOC_LABELS_V1
+  input_size: [520, 520]
+
+preprocessing:
+  normalize:
+    mean: [0.485, 0.456, 0.406]
+    std: [0.229, 0.224, 0.225]
+
+visualization:
+  figure_size: [12, 6]
+  save_results: true
+  output_dir: data/outputs
+
+logging:
+  level: INFO
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+web_app:
+  port: 8501
+  host: localhost
+  title: "Image Segmentation for Scene Understanding"
